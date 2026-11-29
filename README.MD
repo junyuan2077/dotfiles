@@ -13,6 +13,6 @@ Personal shell configuration, designed to be portable across machines.
 Clone the repository and source `bash/init.bash` from `~/.bashrc`:
 
 ```bash
-git clone git@github.com:junyuan2077/dotfiles.git ~/.dotfiles
+git clone https://github.com/junyuan2077/dotfiles.git ~/.dotfiles
 echo '[ -r ~/.dotfiles/bash/init.bash ] && source ~/.dotfiles/bash/init.bash' >> ~/.bashrc
 ```
