@@ -1,0 +1,7 @@
+[alias]
+	lg = log --all --decorate --oneline --graph
+	ss = status -s
+[diff]
+	tool = nvimdiff
+[merge]
+	tool = nvimdiff
