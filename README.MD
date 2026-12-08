@@ -1,6 +1,6 @@
 # dotfiles
 
-Personal shell, tmux, and Neovim configuration, designed to be portable across machines.
+Personal shell, tmux, Neovim, and Git configuration, designed to be portable across machines.
 
 ## Structure
 
@@ -10,7 +10,8 @@ Personal shell, tmux, and Neovim configuration, designed to be portable across m
 - `bash/nvim.bash` — Sets `MANPAGER='nvim +Man!'` when `nvim` is installed.
 - `tmux/tmux.conf` — Tokyo Night status bar, `Ctrl-a` prefix, vim-style pane navigation, and terminal feature settings.
 - `nvim/init.lua` & `nvim/lazy-lock.json` — Neovim config with `lazy.nvim` and `snacks.nvim` picker.
-- `install.sh` — Idempotent setup script that wires up `~/.bashrc` and symlinks `~/.tmux.conf` and `~/.config/nvim` (backing up existing files).
+- `git/gitconfig` — Shared Git aliases (`lg`, `ss`) and `nvimdiff` diff/merge tool config.
+- `install.sh` — Idempotent setup script that wires up `~/.bashrc`, adds `git/gitconfig` to `~/.gitconfig` via `include.path`, and symlinks `~/.tmux.conf` and `~/.config/nvim` (backing up existing files).
 
 ## Usage
 
